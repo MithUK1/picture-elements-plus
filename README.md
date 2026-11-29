@@ -1,7 +1,9 @@
 # Picture Elements Plus
 
-Home Assistant's picture elements card, with a better way to put things on
-your floor plan and a few extras the built-in card doesn't have.
+Home Assistant's picture elements card, with a much nicer way to build your
+floor plan: drag things into place, with snapping and guide lines to keep
+everything lined up, instead of working out percentages in YAML. It also adds
+a few extras the built-in card doesn't have.
 
 It's the built-in card underneath, so on your dashboard it looks and behaves
 the same, and any picture elements YAML you already have keeps working.
@@ -29,6 +31,15 @@ plan, or a live camera.*
 
 ## What it adds
 
+- **Drag things into place, with snapping and guide lines.** Drag any icon,
+  label or text to exactly where you want it on the plan, or drag an entity
+  straight from the list and drop it on the spot. As you move, it snaps to a
+  grid and to the other elements, and guide lines show what you're lined up
+  with: orange when you're level with another element, purple on a quarter
+  or half-way line of the plan. A small chip shows where it will land, so a
+  tidy, evenly spaced plan takes minutes instead of trial and error. Nudge
+  with the arrow keys, and undo with Ctrl+Z if you don't like it.
+
 **On the card**
 
 - **Plan size.** Show the plan bigger or smaller than the card while the
@@ -55,19 +66,16 @@ plan, or a live camera.*
   the exact spot.
 - **Sensible defaults.** Lights, switches and fans toggle when tapped.
   Sensors show their value and people show as badges.
-- **Drag to position**, with snapping and guide lines:
-  - an orange line when you're level with another element
-  - a purple line when you're on a quarter or half-way line of the plan
-  - the position you'll drop at, and the plan's size in pixels
-- **Arrow keys** to nudge the selected element.
+- **Arrow keys** to nudge the selected element. See
+  [Moving things](#moving-things) for how the snapping and guide lines work.
 - **Select several** with Shift-click, then line them up, space them out,
   resize them, move them together or move them to another image.
 - **Fill a room.** Pick a room and add all of its entities in one go, laid
   out in a neat grid.
 - **Undo and redo** with Ctrl+Z and Ctrl+Y.
 
-Dragging comes from Home Assistant itself, which added it to the picture
-elements editor in 2026.11. On older versions everything else works, but
+Dragging needs Home Assistant 2026.11 or later, which added it to the
+picture elements editor. On older versions everything else works, but
 there's no dragging, snapping or nudging.
 
 ## Install
