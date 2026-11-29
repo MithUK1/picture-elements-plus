@@ -40,6 +40,10 @@ plan, or a live camera.*
   tidy, evenly spaced plan takes minutes instead of trial and error. Nudge
   with the arrow keys, and undo with Ctrl+Z if you don't like it.
 
+  <p>
+    <img src="https://raw.githubusercontent.com/MithUK1/picture-elements-plus/main/docs/snap-guides.gif" alt="An icon being dragged across a floor plan. A purple line appears when it reaches a quarter or half-way line of the plan, and an orange line appears when it is level with another icon. The icon snaps to each line." width="420">
+  </p>
+
 **On the card**
 
 - **Plan size.** Show the plan bigger or smaller than the card while the
